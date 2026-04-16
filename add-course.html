@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course - Personal Course Organizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <h1 class="logo">📚 Course Organizer</h1>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="courses.html">My Courses</a></li>
+                    <li><a href="add-course.html">Add Course</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="add-course-section">
+            <h2>Add New Course</h2>
+            <form class="form">
+                <div class="form-group">
+                    <label for="courseName">Course Name:</label>
+                    <input type="text" id="courseName" name="courseName" placeholder="e.g., Advanced Python Programming" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="instructor">Instructor:</label>
+                    <input type="text" id="instructor" name="instructor" placeholder="e.g., Dr. Sarah Johnson" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="creditHours">Credit Hours:</label>
+                    <input type="number" id="creditHours" name="creditHours" min="1" max="6" placeholder="e.g., 3" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="notes">Notes:</label>
+                    <textarea id="notes" name="notes" rows="5" placeholder="Add course details, prerequisites, learning outcomes, etc." required></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-submit">Add Course</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Personal Course Organizer. All rights reserved.</p>
+    </footer>
+</body>
+</html>
